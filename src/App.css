@@ -1,0 +1,117 @@
+.container {
+  background-image: url('C:\Users\Administrator\tryve\src\assets\image 10.png');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* Move everything to the top */
+  padding-top: 100px; /* Push down a bit from the very top */
+  
+}
+
+.logo {
+  width: 500px; /* adjust size */
+  height: auto; /* keep proportions */
+  margin-bottom: 300px; /* gap before buttons */
+}
+
+
+.button {
+  background-color: black;
+  color: white;
+  border: none;
+  width: 300px; /* Fixed width */
+  height: 40px; /* Fixed height */
+  margin: 15px;
+  font-size: 1.3rem;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background-color: blue;
+}
+
+
+.signup-container {
+  background-image: url('/background.png');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  width: 350px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.logo-leaf {
+  font-size: 24px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.terms {
+  font-size: 12px;
+  text-align: left;
+  margin: 15px 0;
+}
+
+.terms a {
+  color: black;
+  text-decoration: underline;
+}
+
+.register-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 30px;
+  width: 100%;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-text {
+  margin-top: 10px;
+  font-size: 14px;
+}
